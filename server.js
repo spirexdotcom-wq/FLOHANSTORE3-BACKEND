@@ -68,8 +68,8 @@ app.post('/api/ipaymu/create-transaction', async (req, res) => {
             product: productName,
             qty: productQty,
             price: productPrice,
-            returnUrl: 'https://flohanstore.my.id/', 
-            cancelUrl: 'https://flohanstore.my.id/', 
+            returnUrl: 'https://spirexdotcom-wq.github.io/flohanstore3/', 
+            cancelUrl: 'https://spirexdotcom-wq.github.io/flohanstore3/', 
             notifyUrl: 'https://flohanstore-3-backend.vercel.app/api/ipaymu/callback', 
             referenceId: order_id || `FLOHAN-IPAYMU-${Date.now()}`,
             buyerName: customer_details ? customer_details.first_name : 'Pelanggan Flohan',
@@ -119,3 +119,4 @@ const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
     console.log(`Server berjalan di port ${PORT}`);
 });
+            
